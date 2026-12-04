@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       WALL ID Pay By Bank (Staging)
+ * Plugin Name:       WALL ID Pay By Bank
  * Plugin URI:        https://wallid.co
  * Description:       Wallid enables merchants to accept account-to-account payments in WooCommerce using Open Banking. Staging build for reorder/69913580.
  * Version:           1.1.15
