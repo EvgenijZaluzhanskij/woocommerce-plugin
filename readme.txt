@@ -1,9 +1,9 @@
 === WALL ID Pay By Bank ===
-Contributors: dianne@corp.wallid.co
+Contributors: diana2008
 Requires at least: 5.0
 Requires PHP: 7.4
 Tested up to: 7.0
-Stable tag: 1.1.13
+Stable tag: 1.1.15
 Tags: woocommerce, open banking, pay by bank, checkout, payments
 License: GPL-3.0-or-later
 
